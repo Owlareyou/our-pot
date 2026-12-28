@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#f6f1e9">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="小金庫">
+<title>我們的小金庫</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🫙</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="app">
+  <p class="center muted" id="loading">載入中…</p>
+
+  <section id="gate" hidden>
+    <h1>我們的小金庫</h1>
+    <form id="gate-form" autocomplete="off">
+      <p id="gate-intro"></p>
+      <label>密碼<input id="code1" type="password" autocomplete="current-password" required></label>
+      <label id="code2-wrap" hidden>再輸入一次<input id="code2" type="password" autocomplete="new-password"></label>
+      <p class="error" id="gate-error" role="alert"></p>
+      <button type="submit" class="primary" id="gate-btn"></button>
+    </form>
+  </section>
+
+  <section id="main" hidden>
+    <header class="top">
+      <h1>我們的小金庫</h1>
+      <p class="muted">目前餘額</p>
+      <p class="balance" id="balance"></p>
+      <div class="actions">
+        <button class="primary" id="add-expense">＋ 支出</button>
+        <button class="secondary" id="add-topup">＋ 存入</button>
+      </div>
+    </header>
+    <p class="error center" id="main-error" role="alert"></p>
+    <div id="months"></div>
+    <p class="center"><button class="link" id="logout">在這台裝置登出</button></p>
+  </section>
+</main>
+
+<div class="sheet-back" id="sheet" hidden>
+  <form class="sheet" id="entry-form" autocomplete="off">
+    <h2 id="sheet-title"></h2>
+    <div class="seg" role="radiogroup" aria-label="類型">
+      <label><input type="radio" name="kind" value="expense" checked><span>支出</span></label>
+      <label><input type="radio" name="kind" value="topup"><span>存入</span></label>
+    </div>
+    <label>金額（NT$）<input id="f-amount" type="number" inputmode="numeric" min="1" step="1" required></label>
+    <label>日期<input id="f-date" type="date" required></label>
+    <label>備註<input id="f-note" type="text" maxlength="200" placeholder="例如：看電影、晚餐"></label>
+    <p class="error" id="sheet-error" role="alert"></p>
+    <div class="row">
+      <button type="button" class="secondary" id="f-cancel">取消</button>
+      <button type="submit" class="primary" id="f-save">儲存</button>
+    </div>
+    <div class="delete-zone" id="delete-zone" hidden>
+      <button type="button" class="danger-link" id="f-delete">刪除這筆</button>
+      <span id="confirm-delete" hidden>確定要刪除嗎？
+        <button type="button" class="danger" id="f-delete-yes">刪除</button>
+        <button type="button" class="link" id="f-delete-no">不要</button>
+      </span>
+    </div>
+  </form>
+</div>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>

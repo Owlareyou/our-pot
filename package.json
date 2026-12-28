@@ -1,0 +1,14 @@
+{
+  "name": "our-pot",
+  "private": true,
+  "type": "module",
+  "description": "Our Pot (我們的小金庫): shared leisure pot",
+  "scripts": {
+    "test": "node --test tests/ledger.test.mjs tests/db.test.mjs",
+    "e2e": "node tests/e2e.mjs",
+    "serve": "python3 -m http.server 8766 -d docs"
+  },
+  "devDependencies": {
+    "playwright": "1.60"
+  }
+}
