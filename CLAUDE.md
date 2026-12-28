@@ -1,4 +1,4 @@
-# Project: Our Pot (我們的小金庫)
+# Project: Our Pot (我們吃喝玩樂一直在花掉的金庫)
 ## What this is
 A shared leisure-spending pot for Jing and their partner. Both top it up together (NT$4,000 per top-off, 2,000 each) when it runs low; shared expenses come out of it. The page shows the current balance and, per month, what was carried over, topped up, spent and left. Both use it from their phones. Live at https://owlareyou.github.io/our-pot/ (repo `Owlareyou/our-pot`, public).
 ## Stack

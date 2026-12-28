@@ -1,4 +1,4 @@
-# 我們的小金庫 (Our Pot)
+# 我們吃喝玩樂一直在花掉的金庫 (Our Pot)
 
 A shared leisure pot for two: top-offs (NT$4,000, 2,000 each) go in, shared expenses come out, shown per month with the leftover carried forward.
 

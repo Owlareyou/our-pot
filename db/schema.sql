@@ -1,4 +1,4 @@
--- Our Pot (我們的小金庫): tables and functions in BooJoe's Supabase project.
+-- Our Pot (我們吃喝玩樂一直在花掉的金庫): tables and functions in BooJoe's Supabase project.
 -- Safe to run again: it only creates what is missing and replaces the functions.
 -- The tables can't be read or written with the public key (RLS on, no policies,
 -- grants revoked). The page calls the pot_* functions, which check the passcode.

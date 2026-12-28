@@ -1,4 +1,4 @@
-# Our Pot (我們的小金庫): progress
+# Our Pot (我們吃喝玩樂一直在花掉的金庫): progress
 
 A shared leisure-spending pot for Jing and their partner. Both top it up together (NT$2,000 each, NT$4,000 per top-off) when it runs low; shared expenses come out of it. Static page on GitHub Pages (repo `Owlareyou/our-pot`, public) + tables in BooJoe's Supabase project (ref `xbjffmsynrfpuaiqluzw`).
 
@@ -16,6 +16,7 @@ From the planning questions (Jing, 2026-12-28):
 2. **Name:** address `/our-pot`, title 我們的小金庫.
 3. **Low-balance warning:** none; just show the balance.
 4. **Who added an entry:** not tracked; amount, date and note only.
+5. **Renamed** (Jing, 2026-12-28): title, header, tab and Home Screen name are now 我們吃喝玩樂一直在花掉的金庫; the address stays `/our-pot`.
 
 ## Items
 - [x] 1. Database: `pot_` tables + passcode-checked functions, applied to Supabase. Done when: the public key can't read the tables directly, and the functions work only with the right passcode (tests/db.test.mjs).

@@ -13,15 +13,16 @@ const rpc = async (fn, body = {}) => {
   return { status: r.status, body: await r.json() };
 };
 const CODE = 'test-' + Math.random().toString(36).slice(2);
-let savedHash = null;
+let savedHash = null, savedAt = null;
 
 before(() => {
-  savedHash = sql('select passcode_hash from public.pot_settings where id = 1')[0].passcode_hash;
+  const row = sql('select passcode_hash, set_at from public.pot_settings where id = 1')[0];
+  savedHash = row.passcode_hash; savedAt = row.set_at;
   sql('update public.pot_settings set passcode_hash = null where id = 1; delete from public.pot_failed_tries;');
 });
 after(() => {
   const h = savedHash === null ? 'null' : `'${savedHash.replace(/'/g, "''")}'`;
-  sql(`update public.pot_settings set passcode_hash = ${h} where id = 1; delete from public.pot_failed_tries; delete from public.pot_entries where note like '[test]%';`);
+  sql(`update public.pot_settings set passcode_hash = ${h}, set_at = ${savedAt === null ? 'null' : `'${savedAt}'`} where id = 1; delete from public.pot_failed_tries; delete from public.pot_entries where note like '[test]%';`);
 });
 
 test('tables are closed to the public key', async () => {
