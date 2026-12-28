@@ -22,7 +22,7 @@ From the planning questions (Jing, 2026-12-28):
 - [x] 2. Monthly math (`docs/ledger.js`). Done when: unit tests cover carry-over, empty months, edits across months.
 - [x] 3. Page: first-run set passcode, unlock, balance, month cards, add/edit/delete. Done when: the Playwright run on a phone-size screen passes (tests/e2e.mjs).
 - [x] 4. Taiwan-wording check of every string.
-- [ ] 5. Push live; reset the database to empty with no passcode set; check the live page loads.
+- [x] 5. Push live; reset the database to empty with no passcode set; check the live page loads.
 
 ## Blocked
 (none)
